@@ -1,0 +1,980 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "B08BF39A-E569-447E-9AD5-2ED08FAA2DCE"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8A3AC845-1068-4F01-9637-D3F8920D0815"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POC/ViewModel/ItemListViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "34"
+            endingLineNumber = "34"
+            landmarkName = "load()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "0E202893-7C77-454B-9C53-C60F5C749429"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POC/ViewModel/ItemListViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "35"
+            endingLineNumber = "35"
+            landmarkName = "load()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "69B467B9-F553-49B8-A4D1-BFEBF77C594F"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POC/ViewModel/ItemListViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "37"
+            endingLineNumber = "37"
+            landmarkName = "load()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "69B467B9-F553-49B8-A4D1-BFEBF77C594F - d33fea58a5371221"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "LBG_POC.ItemListViewModel.load() -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ItemListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "38"
+                  endingLineNumber = "38"
+                  offsetFromSymbolStart = "632">
+               </Location>
+               <Location
+                  uuid = "69B467B9-F553-49B8-A4D1-BFEBF77C594F - cca2dc2637783f05"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Combine.Subscribers.Completion&lt;Swift.Error&gt;) -&gt; () in LBG_POC.ItemListViewModel.load() -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ItemListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "38"
+                  endingLineNumber = "38"
+                  offsetFromSymbolStart = "480">
+               </Location>
+               <Location
+                  uuid = "69B467B9-F553-49B8-A4D1-BFEBF77C594F - 7eba5311ef1100f4"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (Swift.Array&lt;LBG_POC.Item&gt;) -&gt; () in LBG_POC.ItemListViewModel.load() -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ItemListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "38"
+                  endingLineNumber = "38"
+                  offsetFromSymbolStart = "36">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "6C588C57-6A38-423C-AEEC-0ADC46C8CD98"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POC/ViewModel/ProductListViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "30"
+            endingLineNumber = "30"
+            landmarkName = "loadProducts()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "6C588C57-6A38-423C-AEEC-0ADC46C8CD98 - 5494d79b4db46aa0"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "30"
+                  endingLineNumber = "30"
+                  offsetFromSymbolStart = "276">
+               </Location>
+               <Location
+                  uuid = "6C588C57-6A38-423C-AEEC-0ADC46C8CD98 - 765b4be98eba65ec"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POCTests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "30"
+                  endingLineNumber = "30"
+                  offsetFromSymbolStart = "276">
+               </Location>
+               <Location
+                  uuid = "6C588C57-6A38-423C-AEEC-0ADC46C8CD98 - 76de8f54e73dbb95"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POCUITests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCUITests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "30"
+                  endingLineNumber = "30"
+                  offsetFromSymbolStart = "276">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "B3A8D7FC-04CF-4585-AEE8-BE0A50A770EB"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POC/ViewModel/ProductListViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "33"
+            endingLineNumber = "33"
+            landmarkName = "loadProducts()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "B3A8D7FC-04CF-4585-AEE8-BE0A50A770EB - 5494d79b4db46ac5"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "33"
+                  endingLineNumber = "33"
+                  offsetFromSymbolStart = "508">
+               </Location>
+               <Location
+                  uuid = "B3A8D7FC-04CF-4585-AEE8-BE0A50A770EB - 765b4be98eba6589"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POCTests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "33"
+                  endingLineNumber = "33"
+                  offsetFromSymbolStart = "508">
+               </Location>
+               <Location
+                  uuid = "B3A8D7FC-04CF-4585-AEE8-BE0A50A770EB - 76de8f54e73dbbf0"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POCUITests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCUITests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "33"
+                  endingLineNumber = "33"
+                  offsetFromSymbolStart = "508">
+               </Location>
+               <Location
+                  uuid = "B3A8D7FC-04CF-4585-AEE8-BE0A50A770EB - 5494d79b4db46ac5"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "33"
+                  endingLineNumber = "33"
+                  offsetFromSymbolStart = "512">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "60E4F62D-8B80-4FDB-A6B7-64778C8721DE"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POC/ViewModel/ProductListViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "31"
+            endingLineNumber = "31"
+            landmarkName = "loadProducts()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "60E4F62D-8B80-4FDB-A6B7-64778C8721DE - 5494d79b4db46ae6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "32"
+                  endingLineNumber = "32"
+                  offsetFromSymbolStart = "472">
+               </Location>
+               <Location
+                  uuid = "60E4F62D-8B80-4FDB-A6B7-64778C8721DE - 765b4be98eba65aa"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POCTests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "32"
+                  endingLineNumber = "32"
+                  offsetFromSymbolStart = "472">
+               </Location>
+               <Location
+                  uuid = "60E4F62D-8B80-4FDB-A6B7-64778C8721DE - 76de8f54e73dbbd3"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POCUITests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCUITests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "32"
+                  endingLineNumber = "32"
+                  offsetFromSymbolStart = "472">
+               </Location>
+               <Location
+                  uuid = "60E4F62D-8B80-4FDB-A6B7-64778C8721DE - 5494d79b4db46ae6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "32"
+                  endingLineNumber = "32"
+                  offsetFromSymbolStart = "476">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "5E714A6B-BBF1-4374-B9D3-8851F208199D"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POC/LBG_POCApp.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "15"
+            endingLineNumber = "15"
+            landmarkName = "init()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "D635297D-E756-430D-9179-EBD6BC2955BF"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POC/LBG_POCApp.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "16"
+            endingLineNumber = "16"
+            landmarkName = "init()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "537B635C-2B2A-4011-AE2D-8F115E6FE769"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POCUITests/LBG_POCUITests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "26"
+            endingLineNumber = "26"
+            landmarkName = "testProductListLoadsAndDisplaysCells()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "D9069CCD-FAD9-442D-B6BB-D50B12A07366"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POCUITests/LBG_POCUITests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "27"
+            endingLineNumber = "27"
+            landmarkName = "testProductListLoadsAndDisplaysCells()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POC/ViewModel/ProductListViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "42"
+            endingLineNumber = "42"
+            landmarkName = "loadProducts()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 5494d79b4db46bcd"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "1516">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - dab504c83d5758de"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 616a0854582121cf"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "36">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 68d117f0e1eb84ce"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 765b4be98eba6481"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POCTests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "1516">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 527bc52e194a462b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for LBG_POCTests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 9902b58e8b27e963"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for LBG_POCTests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "36">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 73965463099eab72"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for LBG_POCTests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 76de8f54e73dbaf8"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POCUITests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCUITests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "1516">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 5b004e2fc0d33e74"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for LBG_POCUITests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCUITests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 3346825ac317fe7a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for LBG_POCUITests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCUITests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "36">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - e8a87dfcd7d1035"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for LBG_POCUITests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCUITests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 5494d79b4db46b2c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "1536">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - dab504c83d57583f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 616a08545821212e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "36">
+               </Location>
+               <Location
+                  uuid = "7F65D7F4-42F9-4B25-9D6B-BCFEE76E2BBF - 68d117f0e1eb842f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "56">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POC/ViewModel/ProductListViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "41"
+            endingLineNumber = "41"
+            landmarkName = "loadProducts()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 76de8f54e73dbaf8"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POCUITests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCUITests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "1516">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 5494d79b4db46bcd"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "1516">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 5b004e2fc0d33e74"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for LBG_POCUITests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCUITests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - dab504c83d5758de"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 3346825ac317fe7a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for LBG_POCUITests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCUITests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "36">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 616a0854582121cf"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "36">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - e8a87dfcd7d1035"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for LBG_POCUITests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCUITests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 68d117f0e1eb84ce"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 765b4be98eba6481"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POCTests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "1516">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 527bc52e194a462b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for LBG_POCTests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 9902b58e8b27e963"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for LBG_POCTests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "36">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 73965463099eab72"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for LBG_POCTests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 5494d79b4db46b2c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "1536">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - dab504c83d57583f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 616a08545821212e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "36">
+               </Location>
+               <Location
+                  uuid = "B1C6F968-1749-4BF6-A60A-E596B6386D77 - 68d117f0e1eb842f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "56">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "FF3266B7-F241-4540-BBE6-B319043D6A8D"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LBG-POC/ViewModel/ProductListViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "34"
+            endingLineNumber = "34"
+            landmarkName = "loadProducts()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "FF3266B7-F241-4540-BBE6-B319043D6A8D - 5494d79b4db46a24"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "34"
+                  endingLineNumber = "34"
+                  offsetFromSymbolStart = "880">
+               </Location>
+               <Location
+                  uuid = "FF3266B7-F241-4540-BBE6-B319043D6A8D - 76de8f54e73dbb11"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POCUITests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCUITests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "34"
+                  endingLineNumber = "34"
+                  offsetFromSymbolStart = "880">
+               </Location>
+               <Location
+                  uuid = "FF3266B7-F241-4540-BBE6-B319043D6A8D - 765b4be98eba6568"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POCTests.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POCTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "34"
+                  endingLineNumber = "34"
+                  offsetFromSymbolStart = "880">
+               </Location>
+               <Location
+                  uuid = "FF3266B7-F241-4540-BBE6-B319043D6A8D - 5494d79b4db46a24"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for LBG_POC.ProductListViewModel.loadProducts() async -&gt; ()"
+                  moduleName = "LBG-POC"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manishankarkp/Desktop/LBG-POC/LBG-POC/ViewModel/ProductListViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "34"
+                  endingLineNumber = "34"
+                  offsetFromSymbolStart = "884">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

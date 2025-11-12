@@ -1,0 +1,14 @@
+disabled_rules:
+  - trailing_whitespace
+  - line_length
+  - type_name
+
+opt_in_rules:
+  - force_unwrapping
+  - closure_spacing
+
+included:
+  - Sources
+  - Tests
+excluded:
+  - Pods
